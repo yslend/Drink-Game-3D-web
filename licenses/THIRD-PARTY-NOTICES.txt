@@ -1,0 +1,14 @@
+Drink Game 3D — Third-party notices
+Noto Sans KR: Copyright Adobe (2014-2021). SIL Open Font License 1.1; see NotoSansKR-OFL.txt.
+https://openfontlicense.org/
+ithappy: Creative Characters FREE, Food FREE, Furniture FREE. Unity Asset Store Standard EULA.
+https://assetstore.unity.com/packages/3d/characters/humanoids/creative-characters-free-animated-pack-304841
+https://assetstore.unity.com/packages/3d/props/food/food-free-low-poly-3d-models-pack-260726
+https://assetstore.unity.com/packages/3d/props/furniture/cute-furniture-free-low-poly-3d-models-pack-260522
+https://unity.com/legal/as-terms
+Mixamo animations: Adobe Mixamo, video-game use described at https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html
+Music and effects use CC0 1.0 sample recordings from FreePats Spanish classical guitar, ukulele and Versilian Community Sample Library. Full sources and sample hashes: AudioSamples.csv.
+https://freepats.zenvoid.org/Guitar/acoustic-guitar.html
+https://freepats.zenvoid.org/GuitarFamily/ukulele.html
+https://versilian-studios.com/vcsl/
+https://creativecommons.org/publicdomain/zero/1.0/
